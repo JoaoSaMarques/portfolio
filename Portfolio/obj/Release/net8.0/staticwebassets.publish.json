@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "gKCGmQvX29zEI+1ZQ1xjie/RRL62T9TuA5UpzrR6wVY=",
+  "Hash": "ckB4dV9xQB8NdNE8yhO4+8Yj/S456dMLhNfBb/VFhKw=",
   "Source": "Portfolio",
   "BasePath": "portfolio",
   "Mode": "Root",
@@ -55,12 +55,12 @@
       "OriginalItemSpec": "/home/runner/work/portfolio/portfolio/Portfolio/bin/Release/net8.0/wwwroot/_framework/dotnet.js"
     },
     {
-      "Identity": "/home/runner/work/portfolio/portfolio/Portfolio/bin/Release/net8.0/wwwroot/_framework/dotnet.native.8.0.27.334fbklgsz.js",
+      "Identity": "/home/runner/work/portfolio/portfolio/Portfolio/bin/Release/net8.0/wwwroot/_framework/dotnet.native.8.0.34.l8d8ux50rd.js",
       "SourceId": "Portfolio",
       "SourceType": "Computed",
       "ContentRoot": "/home/runner/work/portfolio/portfolio/publish/wwwroot/",
       "BasePath": "portfolio",
-      "RelativePath": "_framework/dotnet.native.8.0.27.334fbklgsz.js",
+      "RelativePath": "_framework/dotnet.native.8.0.34.l8d8ux50rd.js",
       "AssetKind": "Publish",
       "AssetMode": "All",
       "AssetRole": "Primary",
@@ -71,7 +71,7 @@
       "AssetTraitValue": "native",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/runner/work/portfolio/portfolio/Portfolio/bin/Release/net8.0/wwwroot/_framework/dotnet.native.8.0.27.334fbklgsz.js"
+      "OriginalItemSpec": "/home/runner/work/portfolio/portfolio/Portfolio/bin/Release/net8.0/wwwroot/_framework/dotnet.native.8.0.34.l8d8ux50rd.js"
     },
     {
       "Identity": "/home/runner/work/portfolio/portfolio/Portfolio/bin/Release/net8.0/wwwroot/_framework/dotnet.native.wasm",
@@ -93,12 +93,12 @@
       "OriginalItemSpec": "/home/runner/work/portfolio/portfolio/Portfolio/bin/Release/net8.0/wwwroot/_framework/dotnet.native.wasm"
     },
     {
-      "Identity": "/home/runner/work/portfolio/portfolio/Portfolio/bin/Release/net8.0/wwwroot/_framework/dotnet.runtime.8.0.27.7euqhuubym.js",
+      "Identity": "/home/runner/work/portfolio/portfolio/Portfolio/bin/Release/net8.0/wwwroot/_framework/dotnet.runtime.8.0.34.3n3wbq11h0.js",
       "SourceId": "Portfolio",
       "SourceType": "Computed",
       "ContentRoot": "/home/runner/work/portfolio/portfolio/publish/wwwroot/",
       "BasePath": "portfolio",
-      "RelativePath": "_framework/dotnet.runtime.8.0.27.7euqhuubym.js",
+      "RelativePath": "_framework/dotnet.runtime.8.0.34.3n3wbq11h0.js",
       "AssetKind": "Publish",
       "AssetMode": "All",
       "AssetRole": "Primary",
@@ -109,7 +109,7 @@
       "AssetTraitValue": "native",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/runner/work/portfolio/portfolio/Portfolio/bin/Release/net8.0/wwwroot/_framework/dotnet.runtime.8.0.27.7euqhuubym.js"
+      "OriginalItemSpec": "/home/runner/work/portfolio/portfolio/Portfolio/bin/Release/net8.0/wwwroot/_framework/dotnet.runtime.8.0.34.3n3wbq11h0.js"
     },
     {
       "Identity": "/home/runner/work/portfolio/portfolio/Portfolio/bin/Release/net8.0/wwwroot/_framework/icudt_CJK.dat",
@@ -207,42 +207,42 @@
       "OriginalItemSpec": "/home/runner/work/portfolio/portfolio/Portfolio/bin/Release/net8.0/wwwroot/_framework/blazor.webassembly.js"
     },
     {
-      "Identity": "/home/runner/work/portfolio/portfolio/Portfolio/obj/Release/net8.0/compressed/334fbklgsz.gz",
+      "Identity": "/home/runner/work/portfolio/portfolio/Portfolio/obj/Release/net8.0/compressed/3n3wbq11h0.gz",
       "SourceId": "Portfolio",
       "SourceType": "Computed",
       "ContentRoot": "/home/runner/work/portfolio/portfolio/publish/wwwroot/",
       "BasePath": "portfolio",
-      "RelativePath": "_framework/dotnet.native.8.0.27.334fbklgsz.js.gz",
+      "RelativePath": "_framework/dotnet.runtime.8.0.34.3n3wbq11h0.js.gz",
       "AssetKind": "Publish",
       "AssetMode": "All",
       "AssetRole": "Alternative",
       "AssetMergeBehavior": "",
       "AssetMergeSource": "",
-      "RelatedAsset": "/home/runner/work/portfolio/portfolio/Portfolio/bin/Release/net8.0/wwwroot/_framework/dotnet.native.8.0.27.334fbklgsz.js",
+      "RelatedAsset": "/home/runner/work/portfolio/portfolio/Portfolio/bin/Release/net8.0/wwwroot/_framework/dotnet.runtime.8.0.34.3n3wbq11h0.js",
       "AssetTraitName": "Content-Encoding",
       "AssetTraitValue": "gzip",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/runner/work/portfolio/portfolio/Portfolio/obj/Release/net8.0/compressed/334fbklgsz.gz"
+      "OriginalItemSpec": "/home/runner/work/portfolio/portfolio/Portfolio/obj/Release/net8.0/compressed/3n3wbq11h0.gz"
     },
     {
-      "Identity": "/home/runner/work/portfolio/portfolio/Portfolio/obj/Release/net8.0/compressed/7euqhuubym.gz",
+      "Identity": "/home/runner/work/portfolio/portfolio/Portfolio/obj/Release/net8.0/compressed/l8d8ux50rd.gz",
       "SourceId": "Portfolio",
       "SourceType": "Computed",
       "ContentRoot": "/home/runner/work/portfolio/portfolio/publish/wwwroot/",
       "BasePath": "portfolio",
-      "RelativePath": "_framework/dotnet.runtime.8.0.27.7euqhuubym.js.gz",
+      "RelativePath": "_framework/dotnet.native.8.0.34.l8d8ux50rd.js.gz",
       "AssetKind": "Publish",
       "AssetMode": "All",
       "AssetRole": "Alternative",
       "AssetMergeBehavior": "",
       "AssetMergeSource": "",
-      "RelatedAsset": "/home/runner/work/portfolio/portfolio/Portfolio/bin/Release/net8.0/wwwroot/_framework/dotnet.runtime.8.0.27.7euqhuubym.js",
+      "RelatedAsset": "/home/runner/work/portfolio/portfolio/Portfolio/bin/Release/net8.0/wwwroot/_framework/dotnet.native.8.0.34.l8d8ux50rd.js",
       "AssetTraitName": "Content-Encoding",
       "AssetTraitValue": "gzip",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/runner/work/portfolio/portfolio/Portfolio/obj/Release/net8.0/compressed/7euqhuubym.gz"
+      "OriginalItemSpec": "/home/runner/work/portfolio/portfolio/Portfolio/obj/Release/net8.0/compressed/l8d8ux50rd.gz"
     },
     {
       "Identity": "/home/runner/work/portfolio/portfolio/Portfolio/obj/Release/net8.0/compressed/publish/0dxq2in6lx.br",
@@ -376,25 +376,6 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "/home/runner/work/portfolio/portfolio/Portfolio/obj/Release/net8.0/webcil/publish/System.Linq.wasm"
-    },
-    {
-      "Identity": "/home/runner/work/portfolio/portfolio/Portfolio/obj/Release/net8.0/compressed/publish/1rxdwexaow.br",
-      "SourceId": "Portfolio",
-      "SourceType": "Computed",
-      "ContentRoot": "/home/runner/work/portfolio/portfolio/publish/wwwroot/",
-      "BasePath": "portfolio",
-      "RelativePath": "_framework/dotnet.native.8.0.27.334fbklgsz.js.br",
-      "AssetKind": "Publish",
-      "AssetMode": "All",
-      "AssetRole": "Alternative",
-      "AssetMergeBehavior": "",
-      "AssetMergeSource": "",
-      "RelatedAsset": "/home/runner/work/portfolio/portfolio/Portfolio/bin/Release/net8.0/wwwroot/_framework/dotnet.native.8.0.27.334fbklgsz.js",
-      "AssetTraitName": "Content-Encoding",
-      "AssetTraitValue": "br",
-      "CopyToOutputDirectory": "Never",
-      "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/runner/work/portfolio/portfolio/Portfolio/bin/Release/net8.0/wwwroot/_framework/dotnet.native.8.0.27.334fbklgsz.js"
     },
     {
       "Identity": "/home/runner/work/portfolio/portfolio/Portfolio/obj/Release/net8.0/compressed/publish/2hnibk3qja.br",
@@ -815,6 +796,25 @@
       "OriginalItemSpec": "/home/runner/work/portfolio/portfolio/Portfolio/obj/Release/net8.0/webcil/publish/Microsoft.AspNetCore.Components.Web.wasm"
     },
     {
+      "Identity": "/home/runner/work/portfolio/portfolio/Portfolio/obj/Release/net8.0/compressed/publish/cabogqvkyi.br",
+      "SourceId": "Portfolio",
+      "SourceType": "Computed",
+      "ContentRoot": "/home/runner/work/portfolio/portfolio/publish/wwwroot/",
+      "BasePath": "portfolio",
+      "RelativePath": "_framework/dotnet.runtime.8.0.34.3n3wbq11h0.js.br",
+      "AssetKind": "Publish",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "/home/runner/work/portfolio/portfolio/Portfolio/bin/Release/net8.0/wwwroot/_framework/dotnet.runtime.8.0.34.3n3wbq11h0.js",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "br",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "/home/runner/work/portfolio/portfolio/Portfolio/bin/Release/net8.0/wwwroot/_framework/dotnet.runtime.8.0.34.3n3wbq11h0.js"
+    },
+    {
       "Identity": "/home/runner/work/portfolio/portfolio/Portfolio/obj/Release/net8.0/compressed/publish/fd2ebmz4ra.br",
       "SourceId": "Portfolio",
       "SourceType": "Computed",
@@ -965,25 +965,6 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "/home/runner/work/portfolio/portfolio/Portfolio/obj/Release/net8.0/webcil/publish/System.Console.wasm"
-    },
-    {
-      "Identity": "/home/runner/work/portfolio/portfolio/Portfolio/obj/Release/net8.0/compressed/publish/jstqm6ezd2.br",
-      "SourceId": "Portfolio",
-      "SourceType": "Computed",
-      "ContentRoot": "/home/runner/work/portfolio/portfolio/publish/wwwroot/",
-      "BasePath": "portfolio",
-      "RelativePath": "_framework/dotnet.runtime.8.0.27.7euqhuubym.js.br",
-      "AssetKind": "Publish",
-      "AssetMode": "All",
-      "AssetRole": "Alternative",
-      "AssetMergeBehavior": "",
-      "AssetMergeSource": "",
-      "RelatedAsset": "/home/runner/work/portfolio/portfolio/Portfolio/bin/Release/net8.0/wwwroot/_framework/dotnet.runtime.8.0.27.7euqhuubym.js",
-      "AssetTraitName": "Content-Encoding",
-      "AssetTraitValue": "br",
-      "CopyToOutputDirectory": "Never",
-      "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/runner/work/portfolio/portfolio/Portfolio/bin/Release/net8.0/wwwroot/_framework/dotnet.runtime.8.0.27.7euqhuubym.js"
     },
     {
       "Identity": "/home/runner/work/portfolio/portfolio/Portfolio/obj/Release/net8.0/compressed/publish/leetekq6j4.br",
@@ -1269,6 +1250,25 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "/home/runner/work/portfolio/portfolio/Portfolio/obj/Release/net8.0/webcil/publish/Microsoft.AspNetCore.Components.WebAssembly.wasm"
+    },
+    {
+      "Identity": "/home/runner/work/portfolio/portfolio/Portfolio/obj/Release/net8.0/compressed/publish/t61z8zojgg.br",
+      "SourceId": "Portfolio",
+      "SourceType": "Computed",
+      "ContentRoot": "/home/runner/work/portfolio/portfolio/publish/wwwroot/",
+      "BasePath": "portfolio",
+      "RelativePath": "_framework/dotnet.native.8.0.34.l8d8ux50rd.js.br",
+      "AssetKind": "Publish",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "/home/runner/work/portfolio/portfolio/Portfolio/bin/Release/net8.0/wwwroot/_framework/dotnet.native.8.0.34.l8d8ux50rd.js",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "br",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "/home/runner/work/portfolio/portfolio/Portfolio/bin/Release/net8.0/wwwroot/_framework/dotnet.native.8.0.34.l8d8ux50rd.js"
     },
     {
       "Identity": "/home/runner/work/portfolio/portfolio/Portfolio/obj/Release/net8.0/compressed/publish/u51x1weijj.br",
@@ -1708,25 +1708,6 @@
       "OriginalItemSpec": "/home/runner/work/portfolio/portfolio/Portfolio/bin/Release/net8.0/wwwroot/_framework/dotnet.native.wasm"
     },
     {
-      "Identity": "/home/runner/work/portfolio/portfolio/Portfolio/obj/Release/net8.0/compressed/u4bl7h5j9c.gz",
-      "SourceId": "Portfolio",
-      "SourceType": "Computed",
-      "ContentRoot": "/home/runner/work/portfolio/portfolio/publish/wwwroot/",
-      "BasePath": "portfolio",
-      "RelativePath": "_framework/dotnet.js.gz",
-      "AssetKind": "Publish",
-      "AssetMode": "All",
-      "AssetRole": "Alternative",
-      "AssetMergeBehavior": "",
-      "AssetMergeSource": "",
-      "RelatedAsset": "/home/runner/work/portfolio/portfolio/Portfolio/bin/Release/net8.0/wwwroot/_framework/dotnet.js",
-      "AssetTraitName": "Content-Encoding",
-      "AssetTraitValue": "gzip",
-      "CopyToOutputDirectory": "Never",
-      "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/runner/work/portfolio/portfolio/Portfolio/obj/Release/net8.0/compressed/u4bl7h5j9c.gz"
-    },
-    {
       "Identity": "/home/runner/work/portfolio/portfolio/Portfolio/obj/Release/net8.0/compressed/v0b3dv8l3n.gz",
       "SourceId": "Portfolio",
       "SourceType": "Computed",
@@ -1746,7 +1727,7 @@
       "OriginalItemSpec": "/home/runner/work/portfolio/portfolio/Portfolio/obj/Release/net8.0/compressed/v0b3dv8l3n.gz"
     },
     {
-      "Identity": "/home/runner/work/portfolio/portfolio/Portfolio/obj/Release/net8.0/compressed/zw3d4vcl2r.gz",
+      "Identity": "/home/runner/work/portfolio/portfolio/Portfolio/obj/Release/net8.0/compressed/w0cogesuwz.gz",
       "SourceId": "Portfolio",
       "SourceType": "Computed",
       "ContentRoot": "/home/runner/work/portfolio/portfolio/publish/wwwroot/",
@@ -1762,7 +1743,26 @@
       "AssetTraitValue": "gzip",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/runner/work/portfolio/portfolio/Portfolio/obj/Release/net8.0/compressed/zw3d4vcl2r.gz"
+      "OriginalItemSpec": "/home/runner/work/portfolio/portfolio/Portfolio/obj/Release/net8.0/compressed/w0cogesuwz.gz"
+    },
+    {
+      "Identity": "/home/runner/work/portfolio/portfolio/Portfolio/obj/Release/net8.0/compressed/z2rjz39wem.gz",
+      "SourceId": "Portfolio",
+      "SourceType": "Computed",
+      "ContentRoot": "/home/runner/work/portfolio/portfolio/publish/wwwroot/",
+      "BasePath": "portfolio",
+      "RelativePath": "_framework/dotnet.js.gz",
+      "AssetKind": "Publish",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "/home/runner/work/portfolio/portfolio/Portfolio/bin/Release/net8.0/wwwroot/_framework/dotnet.js",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "/home/runner/work/portfolio/portfolio/Portfolio/obj/Release/net8.0/compressed/z2rjz39wem.gz"
     },
     {
       "Identity": "/home/runner/work/portfolio/portfolio/Portfolio/obj/Release/net8.0/scopedcss/bundle/Portfolio.styles.css",
